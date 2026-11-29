@@ -53,13 +53,13 @@ classes: wide
 
 <h3 class="paper-title">
   1. <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6478474">
-    Do Gasoline Price Changes Shift Mobility Choices? Evidence from German Walking Behavior
+    Higher Fuel Prices and Walking Behavior: Evidence from Germany
   </a>
   <span class="paper-note"></span>
 </h3>
 
 <p class="research-meta">
-  Revise and Resubmit, <em>Journal of Environmental Economics and Management</em>
+  Accepted: <em>Journal of Environmental Economics and Management</em>
 </p>
 
 <ul class="research-awards">
@@ -69,7 +69,7 @@ classes: wide
 
 <p>
   <span class="abstract-label">Abstract.</span>
-  Gasoline price policies are central to transportation decarbonization, yet little is known about whether higher fuel costs shift behavior toward non-motorized travel. This paper examines how gasoline price changes affect walking in Germany using regional daily step data from consumer wearables between 2020 and 2022. I study walking responses to both routine gasoline price fluctuations and large, salient price shocks. I find robust evidence that higher gasoline prices causally increase walking. Responses are modest for routine price variation but substantially larger for policy-driven shocks. By contrast, I find no clear evidence that geopolitical-conflict-driven price shocks generate a larger response than routine fluctuations. Overall, the findings suggest that fuel price policies can induce low-carbon mobility shifts along an overlooked margin and may also generate meaningful short-run health co-benefits through increased walking.
+  Gasoline price policies are central to transportation decarbonization, yet little is known about whether higher fuel costs lead people to walk more. Using regional daily step data from consumer wearables in Germany between 2020 and 2022, I estimate how gasoline price changes affect walking, exploiting a shift-share instrument and event studies around two large 2022 price shocks. I find causal evidence that higher gasoline prices increase walking, consistent with substitution away from driving. The response is modest for routine price variation but substantially larger for policy-driven shocks, consistent with a role for price salience. Linking the walking response to the WHO HEAT model, I find that the health benefits of a policy-driven price increase are large relative to its direct emissions savings. The results suggest that fuel-price policies can raise walking along an overlooked margin and generate meaningful health co-benefits.
 </p>
 
 <h3 class="paper-title">
