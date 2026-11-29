@@ -99,11 +99,21 @@ author_profile: true
       <img src="/images/IAEE 1.JPG" alt="19th IAEE European Conference, Munich">
       <span class="memory-wall__flag" title="Germany">🇩🇪</span>
     </div>
+    <div class="memory-wall__photo memory-wall__photo--8">
+      <img src="/images/sea202601.JPG" alt="SEA Annual Meeting, Houston">
+      <span class="memory-wall__flag" title="United States">🇺🇸</span>
+    </div>
   </div>
 </div>
 ## Upcoming
 <p class="text-gray">More to come. Check back soon.</p>
 ## Past conferences
+### 96th Southern Economic Association (SEA) Annual Meeting — Houston, US  
+*November 21-23, 2026*
+![SEA 1](/images/sea202601.JPG){: width="80%" }
+
+![SEA 2](/images/SEA202602.jpg){: width="80%" }
+---
 ### 19th IAEE European Conference — Munich, Germany  
 *September 6-10, 2026*
 ![IAEE 1](/images/IAEE 1.JPG){: width="80%" }
