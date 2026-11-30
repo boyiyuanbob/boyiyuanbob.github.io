@@ -51,6 +51,8 @@ classes: wide
 }
 </style>
 
+## Peer-Reviewed Publications
+
 <h3 class="paper-title">
   1. <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6478474">
     Higher Fuel Prices and Walking Behavior: Evidence from Germany
@@ -62,18 +64,15 @@ classes: wide
   Accepted: <em>Journal of Environmental Economics and Management</em>
 </p>
 
-<ul class="research-awards">
-  <li><em>Best Paper and Presentation Prize, the 12th Canadian PhD & Early Career Workshop in Environmental Economics (CREEA | ACERE)</em></li>
-  <li><em>Jim Gaisford Second Year Paper Prize, University of Calgary</em></li>
-</ul>
-
 <p>
   <span class="abstract-label">Abstract.</span>
   Gasoline price policies are central to transportation decarbonization, yet little is known about whether higher fuel costs lead people to walk more. Using regional daily step data from consumer wearables in Germany between 2020 and 2022, I estimate how gasoline price changes affect walking, exploiting a shift-share instrument and event studies around two large 2022 price shocks. I find causal evidence that higher gasoline prices increase walking, consistent with substitution away from driving. The response is modest for routine price variation but substantially larger for policy-driven shocks, consistent with a role for price salience. Linking the walking response to the WHO HEAT model, I find that the health benefits of a policy-driven price increase are large relative to its direct emissions savings. The results suggest that fuel-price policies can raise walking along an overlooked margin and generate meaningful health co-benefits.
 </p>
 
+## Work in Progress
+
 <h3 class="paper-title">
-  2. Do Pricing Algorithms Change Tax Pass-Through? Station-Level Evidence from Germany’s Fuel-Tax Cut
+  1. Do Pricing Algorithms Change Tax Pass-Through? Station-Level Evidence from Germany’s Fuel-Tax Cut
   <span class="paper-note">(with <a href="https://ajornietaylor.github.io/">Ajornie Taylor</a>)</span>
 </h3>
 
@@ -82,7 +81,7 @@ classes: wide
 </p>
 
 <h3 class="paper-title">
-  3. Strategic Response to Environmental Shocks: The Political Economy of Bank Branch Allocation in China
+  2. Strategic Response to Environmental Shocks: The Political Economy of Bank Branch Allocation in China
   <span class="paper-note">
     (with <a href="https://sites.google.com/view/kqiu/">Kangyu Qiu</a> and 
     <a href="https://sites.google.com/view/shukang/">Shukang Xiao</a>)
