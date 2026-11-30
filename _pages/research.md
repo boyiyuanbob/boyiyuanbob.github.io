@@ -46,8 +46,24 @@ classes: wide
   margin-bottom: 0.35em;
 }
 
-.abstract-label {
+.abstract-toggle {
+  margin-top: 0.2em;
+  margin-bottom: 1.2em;
+}
+
+.abstract-toggle summary {
   font-weight: 600;
+  cursor: pointer;
+  width: fit-content;
+}
+
+.abstract-toggle summary:hover {
+  color: #1a73e8;
+}
+
+.abstract-toggle p {
+  margin-top: 0.5em;
+  margin-bottom: 0;
 }
 </style>
 
@@ -64,10 +80,12 @@ classes: wide
   Accepted: <em>Journal of Environmental Economics and Management</em>
 </p>
 
+<details class="abstract-toggle">
+<summary>Abstract</summary>
 <p>
-  <span class="abstract-label">Abstract.</span>
   Gasoline price policies are central to transportation decarbonization, yet little is known about whether higher fuel costs lead people to walk more. Using regional daily step data from consumer wearables in Germany between 2020 and 2022, I estimate how gasoline price changes affect walking, exploiting a shift-share instrument and event studies around two large 2022 price shocks. I find causal evidence that higher gasoline prices increase walking, consistent with substitution away from driving. The response is modest for routine price variation but substantially larger for policy-driven shocks, consistent with a role for price salience. Linking the walking response to the WHO HEAT model, I find that the health benefits of a policy-driven price increase are large relative to its direct emissions savings. The results suggest that fuel-price policies can raise walking along an overlooked margin and generate meaningful health co-benefits.
 </p>
+</details>
 
 ## Work in Progress
 
