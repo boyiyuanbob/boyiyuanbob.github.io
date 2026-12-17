@@ -109,7 +109,7 @@ classes: wide
 ## Peer-Reviewed Publications
 
 <h3 class="paper-title">
-  1. <a href="https://doi.org/10.1016/j.jeem.2026.103459">
+  1. <a href="https://doi.org/10.1016/j.jeem.2026.103459" target="_blank" rel="noopener">
     Higher Fuel Prices and Walking Behavior: Evidence from Germany
   </a>
   <span class="paper-note"></span>
