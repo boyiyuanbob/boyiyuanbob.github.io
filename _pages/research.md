@@ -133,7 +133,7 @@ classes: wide
 
 <h3 class="paper-title">
   1. Do Pricing Algorithms Change Tax Pass-Through? Station-Level Evidence from Germany’s Fuel-Tax Cut
-  <span class="paper-note">(with <a href="https://ajornietaylor.github.io/">Ajornie Taylor</a>)</span>
+  <span class="paper-note">(with <a href="https://ajornietaylor.github.io/" target="_blank" rel="noopener">Ajornie Taylor</a>)</span>
 </h3>
 
 <p class="research-meta">
@@ -143,8 +143,8 @@ classes: wide
 <h3 class="paper-title">
   2. Strategic Response to Environmental Shocks: The Political Economy of Bank Branch Allocation in China
   <span class="paper-note">
-    (with <a href="https://sites.google.com/view/kqiu/">Kangyu Qiu</a> and 
-    <a href="https://sites.google.com/view/shukang/">Shukang Xiao</a>)
+    (with <a href="https://sites.google.com/view/kqiu/" target="_blank" rel="noopener">Kangyu Qiu</a> and 
+    <a href="https://sites.google.com/view/shukang/" target="_blank" rel="noopener">Shukang Xiao</a>)
   </span>
 </h3>
 
