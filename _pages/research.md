@@ -86,14 +86,18 @@ classes: wide
   flex-basis: 100%;
 }
 
-.paper-link {
+/* Same look as the "Abstract" toggle: page text color, no underline, blue on hover.
+   ".paper-links a.paper-link" is specific enough to override the theme's underlined blue links. */
+.paper-links a.paper-link {
   font-weight: 600;
-  color: #1a73e8;
+  color: inherit;
   text-decoration: none;
+  cursor: pointer;
 }
 
-.paper-link:hover {
-  text-decoration: underline;
+.paper-links a.paper-link:hover {
+  color: #1a73e8;
+  text-decoration: none;
 }
 
 .paper-link i {
