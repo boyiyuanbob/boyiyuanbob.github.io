@@ -8,7 +8,7 @@ classes: wide
 
 <style>
 .paper-title {
-  font-size: 1.15em;
+  font-size: 1em;
   font-weight: 600;
   margin-top: 1.2em;
   margin-bottom: 0.25em;
@@ -31,7 +31,7 @@ classes: wide
 }
 
 .research-meta {
-  font-weight: 600;
+  font-weight: 400;
   margin-top: 0.2em;
   margin-bottom: 0.7em;
 }
