@@ -152,3 +152,12 @@ classes: wide
   Work in Progress; all preliminary results completed
 </p>
 
+<h3 class="paper-title">
+  3. Riding for Free, Driving Less
+  <span class="paper-note">(with <a href="https://sites.google.com/site/andrealanauze/" target="_blank" rel="noopener">Andrea La Nauze</a>)</span>
+</h3>
+
+<p class="research-meta">
+  Work in Progress
+</p>
+
