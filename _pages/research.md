@@ -116,7 +116,7 @@ classes: wide
 </h3>
 
 <p class="research-meta">
-  <em>Journal of Environmental Economics and Management</em>, 2026, 103459
+  <em>Journal of Environmental Economics and Management</em>, 2027, 142: 103459
 </p>
 
 <div class="paper-links">
